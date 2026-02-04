@@ -1,0 +1,174 @@
+{
+  "app": {
+    "name": "SUR 浏览器",
+    "title": "SUR Browser"
+  },
+  "chat": {
+    "placeholder": "问点什么...",
+    "welcomeMessage": "你好！我是 SUR 助手。问我任何问题，我会在网上搜索，将内容转换为 AI 优化的 SUR 格式。",
+    "clearedSources": "我已清除之前的来源。问我新问题，我会搜索最新信息！",
+    "sendMessage": "发送消息",
+    "errorPrefix": "抱歉，发生了错误",
+    "tryAgainLater": "抱歉，发生了错误。请稍后重试。"
+  },
+  "sources": {
+    "title": "SUR 来源",
+    "newSearch": "新搜索",
+    "newSearchTitle": "清除来源并开始新搜索",
+    "sources": "来源",
+    "saved": "已节省",
+    "emptyTitle": "没有 SUR 来源",
+    "emptySubtitle": "提问以搜索网络内容",
+    "open": "打开",
+    "copy": "JSON",
+    "copied": "已复制！"
+  },
+  "agentView": {
+    "title": "代理视图",
+    "subtitle": "AI 看到的内容 (SUR)",
+    "capturing": "正在捕获 DOM...",
+    "cachedSur": "缓存的 SUR",
+    "capturingDom": "正在捕获渲染的 DOM...",
+    "waitingJs": "等待 JS 加载完成",
+    "emptyTitle": "导航到网站",
+    "emptySubtitle": "查看 AI 从渲染的 DOM 中提取的内容",
+    "surStructure": "SUR 结构",
+    "liveSurStructure": "实时 SUR 结构",
+    "renderedDom": "渲染的 DOM"
+  },
+  "humanView": {
+    "title": "人类视图",
+    "subtitle": "原始网站",
+    "emptyTitle": "选择 SUR 来源",
+    "emptySubtitle": "查看原始网站"
+  },
+  "social": {
+    "quickAccess": "社交动态",
+    "loginHint": "登录以阅读您的动态"
+  },
+  "stats": {
+    "original": "原始",
+    "sur": "SUR",
+    "compressed": "已压缩",
+    "domHtml": "DOM HTML",
+    "pages": "页面",
+    "tokens": "令牌",
+    "saved": "已节省"
+  },
+  "status": {
+    "online": "已连接",
+    "offline": "离线",
+    "searching": "搜索中",
+    "converting": "SUR 转换",
+    "analyzing": "分析内容",
+    "generating": "生成回复",
+    "usingContext": "使用现有来源",
+    "directCapture": "直接捕获",
+    "deepDive": "深入分析",
+    "done": "已完成",
+    "error": "错误",
+    "processing": "处理中",
+    "loading": "加载中..."
+  },
+  "savings": {
+    "title": "SUR 节省",
+    "tokens": "令牌",
+    "bytesSaved": "已节省",
+    "compression": "压缩率"
+  },
+  "headlines": {
+    "title": "提取的标题",
+    "note": "这些是发送给 AI 的标题",
+    "read": "阅读"
+  },
+  "browser": {
+    "back": "后退",
+    "forward": "前进",
+    "reload": "刷新",
+    "urlPlaceholder": "输入 URL 或点击 SUR 来源...",
+    "dualView": "双视图",
+    "newTab": "新标签页"
+  },
+  "usedSources": {
+    "title": "来源"
+  },
+  "language": {
+    "select": "语言"
+  },
+  "graph": {
+    "title": "SUR 图谱探索",
+    "openGraph": "图谱",
+    "layers": {
+      "sources": "来源",
+      "structure": "结构",
+      "entities": "实体"
+    },
+    "controls": {
+      "zoomIn": "放大",
+      "zoomOut": "缩小",
+      "center": "居中",
+      "reset": "重置",
+      "focus": "聚焦"
+    },
+    "stats": {
+      "nodes": "节点",
+      "links": "链接"
+    },
+    "empty": {
+      "title": "无数据可视化",
+      "subtitle": "提问以加载 SUR 来源"
+    },
+    "infoCard": {
+      "entityType": "实体类型",
+      "mentions": "提及次数",
+      "type": "类型",
+      "source": "来源"
+    }
+  },
+  "apiKey": {
+    "title": "配置 API 密钥",
+    "description": "输入您的 FRUX API 密钥以启用 AI 搜索和聊天功能。",
+    "label": "API 密钥",
+    "placeholder": "th_live_xxxxx 或 sk_xxxxx",
+    "helpText": "没有 API 密钥？",
+    "getKey": "在 frux.pro 获取",
+    "save": "保存并连接",
+    "cancel": "取消",
+    "validating": "验证中...",
+    "errorEmpty": "请输入 API 密钥",
+    "errorInvalid": "API 密钥格式无效。密钥以 th_ 或 sk_ 开头",
+    "errorUnauthorized": "API 密钥无效。请检查后重试。",
+    "errorConnection": "连接错误。请检查您的网络连接。"
+  },
+  "theme": {
+    "dark": "切换到深色模式",
+    "light": "切换到浅色模式"
+  },
+  "voice": {
+    "start": "开始语音输入",
+    "stop": "停止语音输入",
+    "notSupported": "此浏览器不支持语音输入"
+  },
+  "share": {
+    "title": "分享",
+    "copied": "链接已复制！",
+    "copyLink": "复制链接",
+    "generating": "正在生成分享链接..."
+  },
+  "summary": {
+    "title": "AI 摘要",
+    "generating": "正在生成摘要..."
+  },
+  "shortcuts": {
+    "title": "键盘快捷键",
+    "newSearch": "新搜索",
+    "toggleTheme": "切换主题",
+    "closeModal": "关闭窗口",
+    "send": "发送消息"
+  },
+  "history": {
+    "title": "搜索历史",
+    "clear": "清除历史",
+    "empty": "暂无搜索历史"
+  }
+}

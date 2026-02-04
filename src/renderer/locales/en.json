@@ -1,0 +1,174 @@
+{
+  "app": {
+    "name": "SUR Browser",
+    "title": "SUR Browser"
+  },
+  "chat": {
+    "placeholder": "Ask anything...",
+    "welcomeMessage": "Hello! I'm SUR Assistant. Ask me anything and I'll search the web, converting content to AI-optimized SUR format.",
+    "clearedSources": "I've cleared previous sources. Ask me something new and I'll search for fresh information!",
+    "sendMessage": "Send message",
+    "errorPrefix": "Sorry, an error occurred",
+    "tryAgainLater": "Sorry, an error occurred. Please try again later."
+  },
+  "sources": {
+    "title": "SUR Sources",
+    "newSearch": "New Search",
+    "newSearchTitle": "Clear sources and start new search",
+    "sources": "sources",
+    "saved": "saved",
+    "emptyTitle": "No SUR sources",
+    "emptySubtitle": "Ask a question to search web content",
+    "open": "Open",
+    "copy": "JSON",
+    "copied": "Copied!"
+  },
+  "agentView": {
+    "title": "Agent View",
+    "subtitle": "What AI sees (SUR)",
+    "capturing": "Capturing DOM...",
+    "cachedSur": "SUR from cache",
+    "capturingDom": "Capturing rendered DOM...",
+    "waitingJs": "Waiting for JS to complete loading",
+    "emptyTitle": "Navigate to a site",
+    "emptySubtitle": "to see what AI extracts from rendered DOM",
+    "surStructure": "SUR Structure",
+    "liveSurStructure": "Live SUR Structure",
+    "renderedDom": "Rendered DOM"
+  },
+  "humanView": {
+    "title": "Human View",
+    "subtitle": "Original website",
+    "emptyTitle": "Select a SUR source",
+    "emptySubtitle": "to view the original website"
+  },
+  "social": {
+    "quickAccess": "Social Feeds",
+    "loginHint": "Log in to read your feed"
+  },
+  "stats": {
+    "original": "Original",
+    "sur": "SUR",
+    "compressed": "Compressed",
+    "domHtml": "DOM HTML",
+    "pages": "pages",
+    "tokens": "tokens",
+    "saved": "saved"
+  },
+  "status": {
+    "online": "Connected",
+    "offline": "Offline",
+    "searching": "Searching",
+    "converting": "SUR Conversion",
+    "analyzing": "Analyzing content",
+    "generating": "Generating response",
+    "usingContext": "Using existing sources",
+    "directCapture": "Direct capture",
+    "deepDive": "Deep dive",
+    "done": "Completed",
+    "error": "Error",
+    "processing": "Processing",
+    "loading": "Loading..."
+  },
+  "savings": {
+    "title": "SUR Savings",
+    "tokens": "tokens",
+    "bytesSaved": "saved",
+    "compression": "compression"
+  },
+  "headlines": {
+    "title": "Extracted Headlines",
+    "note": "These are the headlines sent to AI",
+    "read": "Read"
+  },
+  "browser": {
+    "back": "Back",
+    "forward": "Forward",
+    "reload": "Reload",
+    "urlPlaceholder": "Enter URL or click a SUR source...",
+    "dualView": "Dual",
+    "newTab": "New Tab"
+  },
+  "usedSources": {
+    "title": "Sources"
+  },
+  "language": {
+    "select": "Language"
+  },
+  "graph": {
+    "title": "SUR Graph Explorer",
+    "openGraph": "Graph",
+    "layers": {
+      "sources": "Sources",
+      "structure": "Structure",
+      "entities": "Entities"
+    },
+    "controls": {
+      "zoomIn": "Zoom In",
+      "zoomOut": "Zoom Out",
+      "center": "Center",
+      "reset": "Reset",
+      "focus": "Focus"
+    },
+    "stats": {
+      "nodes": "nodes",
+      "links": "links"
+    },
+    "empty": {
+      "title": "No data to visualize",
+      "subtitle": "Ask a question to load SUR sources"
+    },
+    "infoCard": {
+      "entityType": "Entity Type",
+      "mentions": "Mentions",
+      "type": "Type",
+      "source": "Source"
+    }
+  },
+  "apiKey": {
+    "title": "Configure API Key",
+    "description": "Enter your FRUX API key to enable AI-powered search and chat features.",
+    "label": "API Key",
+    "placeholder": "th_live_xxxxx or sk_xxxxx",
+    "helpText": "Don't have an API key?",
+    "getKey": "Get one at frux.pro",
+    "save": "Save & Connect",
+    "cancel": "Cancel",
+    "validating": "Validating...",
+    "errorEmpty": "Please enter an API key",
+    "errorInvalid": "Invalid API key format. Keys start with th_ or sk_",
+    "errorUnauthorized": "Invalid API key. Please check and try again.",
+    "errorConnection": "Connection error. Please check your internet."
+  },
+  "theme": {
+    "dark": "Switch to dark mode",
+    "light": "Switch to light mode"
+  },
+  "voice": {
+    "start": "Start voice input",
+    "stop": "Stop voice input",
+    "notSupported": "Voice input not supported in this browser"
+  },
+  "share": {
+    "title": "Share",
+    "copied": "Link copied!",
+    "copyLink": "Copy link",
+    "generating": "Generating share link..."
+  },
+  "summary": {
+    "title": "AI Summary",
+    "generating": "Generating summary..."
+  },
+  "shortcuts": {
+    "title": "Keyboard Shortcuts",
+    "newSearch": "New search",
+    "toggleTheme": "Toggle theme",
+    "closeModal": "Close modal",
+    "send": "Send message"
+  },
+  "history": {
+    "title": "Search History",
+    "clear": "Clear history",
+    "empty": "No search history yet"
+  }
+}

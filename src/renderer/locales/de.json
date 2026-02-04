@@ -1,0 +1,174 @@
+{
+  "app": {
+    "name": "SUR Browser",
+    "title": "SUR Browser"
+  },
+  "chat": {
+    "placeholder": "Frag etwas...",
+    "welcomeMessage": "Hallo! Ich bin SUR Assistant. Frag mich alles und ich suche im Web, konvertiere Inhalte in KI-optimiertes SUR-Format.",
+    "clearedSources": "Ich habe die vorherigen Quellen gelöscht. Frag mich etwas Neues und ich suche nach aktuellen Informationen!",
+    "sendMessage": "Nachricht senden",
+    "errorPrefix": "Entschuldigung, ein Fehler ist aufgetreten",
+    "tryAgainLater": "Entschuldigung, ein Fehler ist aufgetreten. Bitte versuche es später erneut."
+  },
+  "sources": {
+    "title": "SUR-Quellen",
+    "newSearch": "Neue Suche",
+    "newSearchTitle": "Quellen löschen und neue Suche starten",
+    "sources": "Quellen",
+    "saved": "gespart",
+    "emptyTitle": "Keine SUR-Quellen",
+    "emptySubtitle": "Stelle eine Frage, um Webinhalte zu suchen",
+    "open": "Öffnen",
+    "copy": "JSON",
+    "copied": "Kopiert!"
+  },
+  "agentView": {
+    "title": "Agenten-Ansicht",
+    "subtitle": "Was die KI sieht (SUR)",
+    "capturing": "DOM wird erfasst...",
+    "cachedSur": "SUR aus Cache",
+    "capturingDom": "Gerendertes DOM wird erfasst...",
+    "waitingJs": "Warten auf JS-Ladevorgang",
+    "emptyTitle": "Navigiere zu einer Website",
+    "emptySubtitle": "um zu sehen, was die KI aus dem gerenderten DOM extrahiert",
+    "surStructure": "SUR-Struktur",
+    "liveSurStructure": "Live SUR-Struktur",
+    "renderedDom": "Gerendertes DOM"
+  },
+  "humanView": {
+    "title": "Menschliche Ansicht",
+    "subtitle": "Original-Website",
+    "emptyTitle": "Wähle eine SUR-Quelle",
+    "emptySubtitle": "um die Original-Website anzuzeigen"
+  },
+  "social": {
+    "quickAccess": "Soziale Feeds",
+    "loginHint": "Melde dich an, um deinen Feed zu lesen"
+  },
+  "stats": {
+    "original": "Original",
+    "sur": "SUR",
+    "compressed": "Komprimiert",
+    "domHtml": "DOM HTML",
+    "pages": "Seiten",
+    "tokens": "Token",
+    "saved": "gespart"
+  },
+  "status": {
+    "online": "Verbunden",
+    "offline": "Offline",
+    "searching": "Suche läuft",
+    "converting": "SUR-Konvertierung",
+    "analyzing": "Inhalte analysieren",
+    "generating": "Antwort generieren",
+    "usingContext": "Vorhandene Quellen verwenden",
+    "directCapture": "Direkte Erfassung",
+    "deepDive": "Vertiefung",
+    "done": "Abgeschlossen",
+    "error": "Fehler",
+    "processing": "Verarbeitung",
+    "loading": "Laden..."
+  },
+  "savings": {
+    "title": "SUR-Einsparungen",
+    "tokens": "Token",
+    "bytesSaved": "gespart",
+    "compression": "Kompression"
+  },
+  "headlines": {
+    "title": "Extrahierte Überschriften",
+    "note": "Diese Überschriften wurden an die KI gesendet",
+    "read": "Lesen"
+  },
+  "browser": {
+    "back": "Zurück",
+    "forward": "Vorwärts",
+    "reload": "Neu laden",
+    "urlPlaceholder": "URL eingeben oder SUR-Quelle anklicken...",
+    "dualView": "Dual",
+    "newTab": "Neuer Tab"
+  },
+  "usedSources": {
+    "title": "Quellen"
+  },
+  "language": {
+    "select": "Sprache"
+  },
+  "graph": {
+    "title": "SUR Graph Explorer",
+    "openGraph": "Graph",
+    "layers": {
+      "sources": "Quellen",
+      "structure": "Struktur",
+      "entities": "Entitäten"
+    },
+    "controls": {
+      "zoomIn": "Vergrößern",
+      "zoomOut": "Verkleinern",
+      "center": "Zentrieren",
+      "reset": "Zurücksetzen",
+      "focus": "Fokus"
+    },
+    "stats": {
+      "nodes": "Knoten",
+      "links": "Verbindungen"
+    },
+    "empty": {
+      "title": "Keine Daten zum Visualisieren",
+      "subtitle": "Stellen Sie eine Frage, um SUR-Quellen zu laden"
+    },
+    "infoCard": {
+      "entityType": "Entitätstyp",
+      "mentions": "Erwähnungen",
+      "type": "Typ",
+      "source": "Quelle"
+    }
+  },
+  "apiKey": {
+    "title": "API-Schlüssel konfigurieren",
+    "description": "Geben Sie Ihren FRUX API-Schlüssel ein, um KI-Suche und Chat zu aktivieren.",
+    "label": "API-Schlüssel",
+    "placeholder": "th_live_xxxxx oder sk_xxxxx",
+    "helpText": "Keinen API-Schlüssel?",
+    "getKey": "Holen Sie sich einen bei frux.pro",
+    "save": "Speichern & Verbinden",
+    "cancel": "Abbrechen",
+    "validating": "Validierung...",
+    "errorEmpty": "Bitte geben Sie einen API-Schlüssel ein",
+    "errorInvalid": "Ungültiges API-Schlüssel-Format. Schlüssel beginnen mit th_ oder sk_",
+    "errorUnauthorized": "Ungültiger API-Schlüssel. Bitte überprüfen und erneut versuchen.",
+    "errorConnection": "Verbindungsfehler. Bitte überprüfen Sie Ihre Internetverbindung."
+  },
+  "theme": {
+    "dark": "Zum dunklen Modus wechseln",
+    "light": "Zum hellen Modus wechseln"
+  },
+  "voice": {
+    "start": "Spracheingabe starten",
+    "stop": "Spracheingabe stoppen",
+    "notSupported": "Spracheingabe wird in diesem Browser nicht unterstützt"
+  },
+  "share": {
+    "title": "Teilen",
+    "copied": "Link kopiert!",
+    "copyLink": "Link kopieren",
+    "generating": "Freigabe-Link wird generiert..."
+  },
+  "summary": {
+    "title": "KI-Zusammenfassung",
+    "generating": "Zusammenfassung wird generiert..."
+  },
+  "shortcuts": {
+    "title": "Tastenkürzel",
+    "newSearch": "Neue Suche",
+    "toggleTheme": "Thema wechseln",
+    "closeModal": "Fenster schließen",
+    "send": "Nachricht senden"
+  },
+  "history": {
+    "title": "Suchverlauf",
+    "clear": "Verlauf löschen",
+    "empty": "Keine Suchverlauf vorhanden"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "app": {
+    "name": "SUR Browser",
+    "title": "SUR Browser"
+  },
+  "chat": {
+    "placeholder": "Pregunta algo...",
+    "welcomeMessage": "¡Hola! Soy SUR Assistant. Pregúntame lo que quieras y buscaré en la web, convirtiendo el contenido a formato SUR optimizado para IA.",
+    "clearedSources": "He borrado las fuentes anteriores. ¡Pregúntame algo nuevo y buscaré información actualizada!",
+    "sendMessage": "Enviar mensaje",
+    "errorPrefix": "Lo siento, ha ocurrido un error",
+    "tryAgainLater": "Lo siento, ha ocurrido un error. Por favor, inténtalo más tarde."
+  },
+  "sources": {
+    "title": "Fuentes SUR",
+    "newSearch": "Nueva Búsqueda",
+    "newSearchTitle": "Borrar fuentes y comenzar nueva búsqueda",
+    "sources": "fuentes",
+    "saved": "ahorrados",
+    "emptyTitle": "Sin fuentes SUR",
+    "emptySubtitle": "Haz una pregunta para buscar contenido web",
+    "open": "Abrir",
+    "copy": "JSON",
+    "copied": "¡Copiado!"
+  },
+  "agentView": {
+    "title": "Vista del Agente",
+    "subtitle": "Lo que ve la IA (SUR)",
+    "capturing": "Capturando DOM...",
+    "cachedSur": "SUR en caché",
+    "capturingDom": "Capturando DOM renderizado...",
+    "waitingJs": "Esperando carga de JS",
+    "emptyTitle": "Navega a un sitio",
+    "emptySubtitle": "para ver lo que la IA extrae del DOM renderizado",
+    "surStructure": "Estructura SUR",
+    "liveSurStructure": "Estructura SUR en vivo",
+    "renderedDom": "DOM Renderizado"
+  },
+  "humanView": {
+    "title": "Vista Humana",
+    "subtitle": "Sitio original",
+    "emptyTitle": "Selecciona una fuente SUR",
+    "emptySubtitle": "para ver el sitio original"
+  },
+  "social": {
+    "quickAccess": "Feeds Sociales",
+    "loginHint": "Inicia sesión para leer tu feed"
+  },
+  "stats": {
+    "original": "Original",
+    "sur": "SUR",
+    "compressed": "Comprimido",
+    "domHtml": "DOM HTML",
+    "pages": "páginas",
+    "tokens": "tokens",
+    "saved": "ahorrados"
+  },
+  "status": {
+    "online": "Conectado",
+    "offline": "Sin conexión",
+    "searching": "Buscando",
+    "converting": "Conversión SUR",
+    "analyzing": "Analizando contenido",
+    "generating": "Generando respuesta",
+    "usingContext": "Usando fuentes existentes",
+    "directCapture": "Captura directa",
+    "deepDive": "Profundización",
+    "done": "Completado",
+    "error": "Error",
+    "processing": "Procesando",
+    "loading": "Cargando..."
+  },
+  "savings": {
+    "title": "Ahorro SUR",
+    "tokens": "tokens",
+    "bytesSaved": "ahorrados",
+    "compression": "compresión"
+  },
+  "headlines": {
+    "title": "Titulares Extraídos",
+    "note": "Estos son los titulares enviados a la IA",
+    "read": "Leer"
+  },
+  "browser": {
+    "back": "Atrás",
+    "forward": "Adelante",
+    "reload": "Recargar",
+    "urlPlaceholder": "Introduce URL o haz clic en una fuente SUR...",
+    "dualView": "Dual",
+    "newTab": "Nueva pestaña"
+  },
+  "usedSources": {
+    "title": "Fuentes"
+  },
+  "language": {
+    "select": "Idioma"
+  },
+  "graph": {
+    "title": "Explorador de Grafo SUR",
+    "openGraph": "Grafo",
+    "layers": {
+      "sources": "Fuentes",
+      "structure": "Estructura",
+      "entities": "Entidades"
+    },
+    "controls": {
+      "zoomIn": "Acercar",
+      "zoomOut": "Alejar",
+      "center": "Centrar",
+      "reset": "Restablecer",
+      "focus": "Enfocar"
+    },
+    "stats": {
+      "nodes": "nodos",
+      "links": "enlaces"
+    },
+    "empty": {
+      "title": "Sin datos para visualizar",
+      "subtitle": "Haz una pregunta para cargar fuentes SUR"
+    },
+    "infoCard": {
+      "entityType": "Tipo de Entidad",
+      "mentions": "Menciones",
+      "type": "Tipo",
+      "source": "Fuente"
+    }
+  },
+  "apiKey": {
+    "title": "Configurar clave API",
+    "description": "Ingresa tu clave API de FRUX para habilitar búsqueda y chat con IA.",
+    "label": "Clave API",
+    "placeholder": "th_live_xxxxx o sk_xxxxx",
+    "helpText": "¿No tienes una clave API?",
+    "getKey": "Obtén una en frux.pro",
+    "save": "Guardar y conectar",
+    "cancel": "Cancelar",
+    "validating": "Validando...",
+    "errorEmpty": "Por favor ingresa una clave API",
+    "errorInvalid": "Formato de clave API inválido. Las claves comienzan con th_ o sk_",
+    "errorUnauthorized": "Clave API inválida. Por favor verifica e intenta de nuevo.",
+    "errorConnection": "Error de conexión. Verifica tu conexión a internet."
+  },
+  "theme": {
+    "dark": "Cambiar a modo oscuro",
+    "light": "Cambiar a modo claro"
+  },
+  "voice": {
+    "start": "Iniciar entrada de voz",
+    "stop": "Detener entrada de voz",
+    "notSupported": "Entrada de voz no compatible con este navegador"
+  },
+  "share": {
+    "title": "Compartir",
+    "copied": "¡Enlace copiado!",
+    "copyLink": "Copiar enlace",
+    "generating": "Generando enlace para compartir..."
+  },
+  "summary": {
+    "title": "Resumen IA",
+    "generating": "Generando resumen..."
+  },
+  "shortcuts": {
+    "title": "Atajos de Teclado",
+    "newSearch": "Nueva búsqueda",
+    "toggleTheme": "Cambiar tema",
+    "closeModal": "Cerrar ventana",
+    "send": "Enviar mensaje"
+  },
+  "history": {
+    "title": "Historial de Búsquedas",
+    "clear": "Borrar historial",
+    "empty": "Sin historial de búsquedas"
+  }
+}
